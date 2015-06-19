@@ -1,3 +1,3 @@
 Welcome to the sparta-module wiki!
 
-[Menu]
+[Menu设计](menu)
